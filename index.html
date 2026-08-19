@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DataPulse — Turn Data Into Decisions</title>
+
+    <meta
+        name="description"
+        content="DataPulse helps teams understand business data through clear analytics, reports and insights."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <a href="#" class="logo">
+                <span class="logo-mark">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+
+                <span>DataPulse</span>
+            </a>
+
+            <nav class="desktop-nav">
+
+                <a href="#product">Product</a>
+                <a href="#features">Features</a>
+                <a href="#workflow">How it works</a>
+                <a href="#about">About</a>
+
+            </nav>
+
+            <a href="#start" class="nav-button">
+                Get Started
+            </a>
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                aria-label="Open menu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu">
+
+            <a href="#product">Product</a>
+            <a href="#features">Features</a>
+            <a href="#workflow">How it works</a>
+            <a href="#about">About</a>
+            <a href="#start" class="mobile-cta">Get Started</a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-background"></div>
+
+            <div class="hero-container">
+
+                <div class="hero-content reveal">
+
+                    <div class="eyebrow">
+                        <span class="pulse-dot"></span>
+                        Analytics, simplified
+                    </div>
+
+                    <h1>
+                        Turn your data
+                        <span>into decisions.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        DataPulse brings your most important business metrics,
+                        trends and insights into one clear workspace.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a href="#product" class="primary-button">
+                            Explore dashboard
+                            <span>→</span>
+                        </a>
+
+                        <a href="#features" class="secondary-button">
+                            See features
+                        </a>
+
+                    </div>
+
+                    <div class="hero-note">
+                        <span>✦</span>
+                        Built for teams that value clarity.
+                    </div>
+
+                </div>
+
+
+                <!-- Dashboard Preview -->
+
+                <div class="hero-dashboard reveal">
+
+                    <div class="dashboard-window">
+
+                        <div class="window-top">
+
+                            <div class="window-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="window-title">
+                                DataPulse / Overview
+                            </div>
+
+                            <div class="window-action">
+                                August 2026
+                            </div>
+
+                        </div>
+
+
+                        <div class="dashboard-body">
+
+                            <div class="dashboard-sidebar">
+
+                                <div class="side-brand">
+                                    DP
+                                </div>
+
+                                <div class="side-item active">
+                                    <span>▦</span>
+                                    Overview
+                                </div>
+
+                                <div class="side-item">
+                                    <span>◫</span>
+                                    Analytics
+                                </div>
+
+                                <div class="side-item">
+                                    <span>◌</span>
+                                    Reports
+                                </div>
+
+                                <div class="side-item">
+                                    <span>⚙</span>
+                                    Settings
+                                </div>
+
+                            </div>
+
+
+                            <div class="dashboard-main">
+
+                                <div class="dashboard-heading">
+
+                                    <div>
+                                        <p class="small-label">Overview</p>
+                                        <h3>Good morning, team.</h3>
+                                    </div>
+
+                                    <button class="export-button">
+                                        Export report
+                                    </button>
+
+                                </div>
+
+
+                                <div class="metric-grid">
+
+                                    <div class="metric-card">
+
+                                        <div class="metric-top">
+                                            <span>Revenue</span>
+                                            <span class="metric-icon">↗</span>
+                                        </div>
+
+                                        <strong>₹24.8L</strong>
+
+                                        <small>
+                                            <span class="positive">+18.4%</span>
+                                            vs previous period
+                                        </small>
+
+                                    </div>
+
+
+                                    <div class="metric-card">
+
+                                        <div class="metric-top">
+                                            <span>Customers</span>
+                                            <span class="metric-icon">◉</span>
+                                        </div>
+
+                                        <strong>12,840</strong>
+
+                                        <small>
+                                            <span class="positive">+9.2%</span>
+                                            vs previous period
+                                        </small>
+
+                                    </div>
+
+
+                                    <div class="metric-card">
+
+                                        <div class="metric-top">
+                                            <span>Conversion</span>
+                                            <span class="metric-icon">◎</span>
+                                        </div>
+
+                                        <strong>8.4%</strong>
+
+                                        <small>
+                                            <span class="positive">+2.1%</span>
+                                            vs previous period
+                                        </small>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="chart-card">
+
+                                    <div class="chart-header">
+
+                                        <div>
+                                            <p class="small-label">
+                                                Revenue performance
+                                            </p>
+
+                                            <h4>
+                                                ₹24.8L
+                                                <span>+18.4%</span>
+                                            </h4>
+                                        </div>
+
+                                        <div class="chart-tabs">
+                                            <button class="active">30D</button>
+                                            <button>90D</button>
+                                            <button>1Y</button>
+                                        </div>
+
+                                    </div>
+
+
+                                    <div class="chart">
+
+                                        <div class="chart-grid-line line-one"></div>
+                                        <div class="chart-grid-line line-two"></div>
+                                        <div class="chart-grid-line line-three"></div>
+
+                                        <svg
+                                            viewBox="0 0 600 180"
+                                            preserveAspectRatio="none"
+                                            class="chart-svg"
+                                        >
+
+                                            <defs>
+
+                                                <linearGradient
+                                                    id="areaGradient"
+                                                    x1="0"
+                                                    y1="0"
+                                                    x2="0"
+                                                    y2="1"
+                                                >
+
+                                                    <stop
+                                                        offset="0%"
+                                                        stop-opacity=".28"
+                                                    />
+
+                                                    <stop
+                                                        offset="100%"
+                                                        stop-opacity="0"
+                                                    />
+
+                                                </linearGradient>
+
+                                            </defs>
+
+
+                                            <path
+                                                class="chart-area"
+                                                d="M0,145
+                                                C35,132 45,140 75,122
+                                                C110,101 120,116 150,104
+                                                C180,92 190,110 220,86
+                                                C250,63 270,78 300,67
+                                                C335,54 350,72 375,50
+                                                C405,30 430,48 450,35
+                                                C480,18 500,31 520,20
+                                                C550,8 570,20 600,5
+                                                L600,180 L0,180 Z"
+                                            ></path>
+
+
+                                            <path
+                                                class="chart-line"
+                                                d="M0,145
+                                                C35,132 45,140 75,122
+                                                C110,101 120,116 150,104
+                                                C180,92 190,110 220,86
+                                                C250,63 270,78 300,67
+                                                C335,54 350,72 375,50
+                                                C405,30 430,48 450,35
+                                                C480,18 500,31 520,20
+                                                C550,8 570,20 600,5"
+                                            ></path>
+
+
+                                            <circle
+                                                cx="520"
+                                                cy="20"
+                                                r="5"
+                                                class="chart-point"
+                                            ></circle>
+
+                                        </svg>
+
+
+                                        <div class="chart-labels">
+
+                                            <span>Aug 1</span>
+                                            <span>Aug 8</span>
+                                            <span>Aug 15</span>
+                                            <span>Aug 22</span>
+                                            <span>Aug 30</span>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PRODUCT INTRO ================= -->
+
+        <section class="product-section" id="product">
+
+            <div class="section-container">
+
+                <div class="section-heading reveal">
+
+                    <div class="section-tag">
+                        THE WORKSPACE
+                    </div>
+
+                    <h2>
+                        Everything important,
+                        <span>in one view.</span>
+                    </h2>
+
+                    <p>
+                        Stop jumping between spreadsheets and disconnected
+                        reports. DataPulse gives your team a focused view
+                        of what matters.
+                    </p>
+
+                </div>
+
+
+                <div class="product-showcase reveal">
+
+                    <div class="showcase-card">
+
+                        <div class="showcase-header">
+
+                            <div>
+                                <p>Performance overview</p>
+                                <h3>Business health</h3>
+                            </div>
+
+                            <span class="status-badge">
+                                ● Live
+                            </span>
+
+                        </div>
+
+
+                        <div class="showcase-stats">
+
+                            <div class="showcase-stat">
+
+                                <span>Total sales</span>
+
+                                <strong>₹8.42L</strong>
+
+                                <small>
+                                    +12.8%
+                                </small>
+
+                            </div>
+
+
+                            <div class="showcase-stat">
+
+                                <span>Orders</span>
+
+                                <strong>2,481</strong>
+
+                                <small>
+                                    +7.4%
+                                </small>
+
+                            </div>
+
+
+                            <div class="showcase-stat">
+
+                                <span>Avg. order</span>
+
+                                <strong>₹3,394</strong>
+
+                                <small>
+                                    +4.1%
+                                </small>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="mini-analytics">
+
+                            <div class="mini-chart">
+
+                                <div class="mini-bar" style="height: 40%"></div>
+                                <div class="mini-bar" style="height: 52%"></div>
+                                <div class="mini-bar" style="height: 45%"></div>
+                                <div class="mini-bar" style="height: 70%"></div>
+                                <div class="mini-bar" style="height: 62%"></div>
+                                <div class="mini-bar" style="height: 82%"></div>
+                                <div class="mini-bar" style="height: 76%"></div>
+                                <div class="mini-bar" style="height: 94%"></div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="insight-box">
+
+                            <div class="insight-symbol">
+                                ✦
+                            </div>
+
+                            <div>
+
+                                <strong>Performance insight</strong>
+
+                                <p>
+                                    Sales are trending upward this period.
+                                    Use the dashboard to investigate the
+                                    strongest channels.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FEATURES ================= -->
+
+        <section class="features-section" id="features">
+
+            <div class="section-container">
+
+                <div class="feature-heading reveal">
+
+                    <div class="section-tag">
+                        CORE FEATURES
+                    </div>
+
+                    <h2>
+                        Less noise.
+                        <span>More signal.</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="features-grid">
+
+
+                    <article class="feature-card reveal">
+
+                        <div class="feature-number">
+                            01
+                        </div>
+
+                        <div class="feature-icon">
+                            ◒
+                        </div>
+
+                        <h3>
+                            Clear analytics
+                        </h3>
+
+                        <p>
+                            See your most important metrics without
+                            digging through complicated spreadsheets.
+                        </p>
+
+                        <div class="feature-arrow">
+                            →
+                        </div>
+
+                    </article>
+
+
+                    <article class="feature-card reveal">
+
+                        <div class="feature-number">
+                            02
+                        </div>
+
+                        <div class="feature-icon">
+                            ▤
+                        </div>
+
+                        <h3>
+                            Actionable reports
+                        </h3>
+
+                        <p>
+                            Organize performance information into
+                            reports that are easy for teams to understand.
+                        </p>
+
+                        <div class="feature-arrow">
+                            →
+                        </div>
+
+                    </article>
+
+
+                    <article class="feature-card reveal">
+
+                        <div class="feature-number">
+                            03
+                        </div>
+
+                        <div class="feature-icon">
+                            ✦
+                        </div>
+
+                        <h3>
+                            Useful insights
+                        </h3>
+
+                        <p>
+                            Identify meaningful trends and focus attention
+                            where it can have the biggest impact.
+                        </p>
+
+                        <div class="feature-arrow">
+                            →
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= WORKFLOW ================= -->
+
+        <section class="workflow-section" id="workflow">
+
+            <div class="section-container">
+
+                <div class="workflow-grid">
+
+                    <div class="workflow-content reveal">
+
+                        <div class="section-tag">
+                            HOW IT WORKS
+                        </div>
+
+                        <h2>
+                            From raw numbers
+                            <span>to clear action.</span>
+                        </h2>
+
+                        <p>
+                            DataPulse keeps the process simple. Bring your
+                            business information together, understand what
+                            is happening and decide what to do next.
+                        </p>
+
+                        <a href="#start" class="primary-button">
+                            Start exploring
+                            <span>→</span>
+                        </a>
+
+                    </div>
+
+
+                    <div class="steps reveal">
+
+                        <div class="step">
+
+                            <div class="step-number">
+                                01
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    Connect your data
+                                </h3>
+
+                                <p>
+                                    Bring relevant business information
+                                    into one workspace.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="step">
+
+                            <div class="step-number">
+                                02
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    Understand performance
+                                </h3>
+
+                                <p>
+                                    Explore trends, metrics and patterns
+                                    through a focused dashboard.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="step">
+
+                            <div class="step-number">
+                                03
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    Take action
+                                </h3>
+
+                                <p>
+                                    Use the information to make clearer,
+                                    faster business decisions.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="about-section" id="about">
+
+            <div class="section-container">
+
+                <div class="about-card reveal">
+
+                    <div class="about-mark">
+                        DP
+                    </div>
+
+                    <div class="about-content">
+
+                        <div class="section-tag">
+                            BUILT AROUND CLARITY
+                        </div>
+
+                        <h2>
+                            Good analytics should
+                            <span>feel simple.</span>
+                        </h2>
+
+                        <p>
+                            DataPulse is designed around a straightforward
+                            idea: business data is useful when people can
+                            understand it quickly and act on it confidently.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CTA ================= -->
+
+        <section class="cta-section" id="start">
+
+            <div class="cta-glow"></div>
+
+            <div class="section-container">
+
+                <div class="cta-content reveal">
+
+                    <div class="section-tag">
+                        READY WHEN YOU ARE
+                    </div>
+
+                    <h2>
+                        Make your next
+                        <span>decision clearer.</span>
+                    </h2>
+
+                    <p>
+                        Explore a simpler way to understand your business data.
+                    </p>
+
+                    <button class="primary-button cta-button" id="startButton">
+                        Explore DataPulse
+                        <span>→</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <a href="#" class="logo">
+
+                    <span class="logo-mark">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+
+                    <span>DataPulse</span>
+
+                </a>
+
+                <p>
+                    A concept analytics workspace designed
+                    around clarity.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <div>
+
+                    <span>Product</span>
+
+                    <a href="#product">Dashboard</a>
+                    <a href="#features">Features</a>
+
+                </div>
+
+
+                <div>
+
+                    <span>Explore</span>
+
+                    <a href="#workflow">How it works</a>
+                    <a href="#about">About</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 DataPulse concept.
+            </span>
+
+            <span>
+                Built with HTML, CSS & JavaScript.
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= TOAST ================= -->
+
+    <div class="toast" id="toast">
+
+        <span>✦</span>
+
+        <div>
+            <strong>Welcome to DataPulse</strong>
+            <p>This is a frontend product concept.</p>
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
